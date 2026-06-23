@@ -1,0 +1,1 @@
+- Community: One codominium / closed community, that will be a group within the app that shares the same knowledge base
